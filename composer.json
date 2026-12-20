@@ -1,5 +1,5 @@
 {
-    "name": "netgen/media-site-data",
+    "name": "se7enxweb/media-site-data",
     "description": "Demo data for Netgen Media Site",
     "license": "GPL-2.0-only",
     "authors": [
@@ -13,7 +13,10 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "3.3.x-dev"
+            "dev-3.3": "3.3.x-dev"
         }
+    },
+    "replace": {
+        "netgen/media-site-data": "self.version"
     }
 }
